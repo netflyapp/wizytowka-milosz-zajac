@@ -19,4 +19,9 @@
   - Zaktualizowano linki społecznościowe: Facebook `https://www.facebook.com/DorotaMastalskaBiznesowo`, Instagram `https://www.instagram.com/poukladany.biznes/`.
   - Wykorzystano zdjęcie z projektu: https://platforma.korkiai.pl/wp-content/uploads/2025/09/dorptamastalska.jpg
 
+- Opublikowano projekt na GitHubie.
+  - Utworzono repozytorium: https://github.com/netflyapp/wizytowka-milosz-zajac
+  - Dodano plik `.gitignore` dla macOS i IDE.
+  - Wszystkie pliki zostały dodane do repozytorium i wypchnięte na GitHub.
+
 
